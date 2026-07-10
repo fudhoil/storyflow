@@ -1,0 +1,12 @@
+node_modules/
+backend/node_modules/
+.DS_Store
+*.iml
+.idea/
+android/.gradle/
+android/build/
+android/app/build/
+local.properties
+*.apk
+*.aab
+.verification-screenshots/

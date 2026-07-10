@@ -1,0 +1,19 @@
+{
+  "name": "storyflow-api",
+  "version": "1.0.0",
+  "description": "REST API for Storyflow Android reader powered by wattpad-scraper",
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "wattpad-scraper": "^1.0.0"
+  }
+}
