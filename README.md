@@ -51,15 +51,23 @@ Endpoints:
 
 **Physical device (local):** Change the server URL in Settings to your computer's LAN IP, e.g. `http://192.168.1.10:3847`.
 
-### 3. Deploy API to Railway (production)
+### 3. Deploy API to production
 
-See **[backend/DEPLOY.md](backend/DEPLOY.md)** for full steps. Summary:
+| Platform | Guide |
+|----------|-------|
+| **Fly.io** | [backend/DEPLOY-FLY.md](backend/DEPLOY-FLY.md) — recommended for SEA (`sin` region) |
+| **Railway** | [backend/DEPLOY.md](backend/DEPLOY.md) |
 
-1. Push repo to GitHub
-2. Railway → New Project → Deploy from GitHub
-3. Set service **Root Directory** to `backend`
-4. Generate a public domain
-5. In the Android app **Settings**, set API URL to your Railway URL (`https://….up.railway.app`)
+Summary (Fly.io):
+
+```bash
+cd backend
+fly auth login
+fly launch --no-deploy --copy-config --name storyflow-api-fudhoil --region sin
+fly deploy
+```
+
+Then set the Android app **Settings → API URL** to `https://storyflow-api-fudhoil.fly.dev`.
 
 ## Requirements
 
